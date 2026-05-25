@@ -1,0 +1,157 @@
+\documentclass[11pt]{article}
+\usepackage[most]{tcolorbox}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{arydshln}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{ragged2e}
+\usepackage{setspace}
+\geometry{margin=1in}
+
+% --- tcolorbox style for the header panel ---
+\tcbset{
+  examhdr/.style={
+    enhanced,
+    boxrule=0.4pt,
+    colback=white,
+    colframe=black,
+    sharp corners,
+    drop shadow,
+    left=8pt,right=8pt,top=6pt,bottom=6pt,
+  }
+}
+
+\begin{document}
+
+%==================== TOP BAR ====================%
+\noindent
+\begin{minipage}{0.14\textwidth}
+  \includegraphics[width=\linewidth]{GIM_Blue_PNG_Logo.png}
+\end{minipage}
+\hfill
+\begin{minipage}{0.82\textwidth}
+  \centering
+  {\LARGE\bfseries GOA INSTITUTE OF MANAGEMENT\par}
+  \vspace{2pt}
+  \rule{0.96\linewidth}{0.4pt}\par
+  \vspace{2pt}
+  {\normalsize Sanquelim Campus, Poriem, Sattari, Goa\par}
+\end{minipage}
+
+\vspace{8pt}
+\noindent\rule{\textwidth}{2pt}
+\vspace{6pt}
+
+%==================== INFO PANEL ====================%
+\begin{tcolorbox}[examhdr]
+\renewcommand{\arraystretch}{1.35}
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}p{7.4cm} : p{6.2cm} @{}}
+\textbf{Program:} \quad PGDM--HCM &
+\textbf{Exam:} \quad Mid Term Examination \\
+\textbf{Academic Year:} \quad 2025--26 &
+\textbf{Weightage:} \quad 30\% \\
+\textbf{Term:} \quad III &
+\textbf{Maximum Marks:} \quad 54 \\
+\textbf{Course:} \quad Healthcare Analytics &
+\textbf{Duration:} \quad 2 Hours \\
+\multicolumn{2}{@{}l}{\textbf{Name of Instructor:} \quad Dr Alok Tiwari}
+\end{tabular}
+\end{tcolorbox}
+
+\vspace{6pt}
+\noindent\rule{\textwidth}{2pt}
+\vspace{6pt}
+
+%==================== INSTRUCTIONS ====================%
+{\bfseries Instructions:}
+\begin{itemize}[leftmargin=1.2cm,itemsep=4pt]
+  \item There are \textbf{three case-based questions}. All questions are compulsory.
+  \item Each question carries \textbf{18 marks}. Total marks = 54.
+  \item \textbf{Exam Type:} Open Book.
+  \item One handwritten A4 sheet (both sides) is allowed.
+  \item Calculators are allowed. Electronic devices are not permitted.
+  \item Marks will be awarded for reasoning, interpretation, and managerial insight.
+\end{itemize}
+
+\vspace{2pt}
+\noindent\rule{\textwidth}{2pt}
+\vspace{6pt}
+
+%==================== CASE 1 ====================%
+\section*{Ques. 1: Rising Cost Without Visible Growth (18 Marks)}
+
+A tertiary-care hospital reports that its total inpatient cost has increased by 18\% over one
+year, even though admissions have remained almost unchanged. The finance team notes
+that staffing levels and medicine prices are stable. At the same time, bed occupancy has
+increased slightly and average length of stay has gone up from 4.1 days to 5.3 days.
+
+Senior management believes the cost increase is ``inevitable due to case complexity,'' while
+operations managers suspect internal inefficiencies.
+
+\begin{enumerate}[label=\textbf{1.\arabic*},leftmargin=1.2cm]
+  \item Using descriptive analytics, identify two metrics (other than total cost) that should
+  be analysed to understand the situation. Explain why each metric is relevant.
+  \item Suppose the distribution of length of stay shows a few very long-stay patients.
+  Identify suitable summary statistics, compute them if data is provided, and explain what
+  risk this creates for hospital operations.
+  \item Apply diagnostic analytics thinking to suggest two possible internal causes of rising
+  cost that are not related to demand. For each cause, mention one data check that would
+  help confirm it.
+\end{enumerate}
+
+\vspace{2pt}
+\noindent\rule{\textwidth}{0.4pt}
+\vspace{4pt}
+
+%==================== CASE 2 ====================%
+\section*{Ques. 2: When Dashboards Fail to Drive Action (18 Marks)}
+
+A hospital launches a new performance dashboard for senior leadership. The dashboard
+shows average waiting time, bed occupancy, claim denial rate, and patient satisfaction.
+Despite regular reviews, department heads report that the dashboard does not help them
+decide what actions to take.
+
+Some managers argue that the problem lies not in data quality, but in how the metrics are
+defined and presented.
+
+\begin{enumerate}[label=\textbf{2.\arabic*},leftmargin=1.2cm]
+  \item Explain two reasons why dashboards often fail to support managerial decisions,
+  even when accurate data is available.
+  \item The dashboard reports only average waiting time. Explain why this may hide patient
+  experience problems. Identify one additional statistic that should be included and justify
+  your choice.
+  \item Redefine one healthcare KPI of your choice so that it becomes decision-ready. Your
+  answer must include definition, target, segmentation, and action trigger.
+\end{enumerate}
+
+\vspace{2pt}
+\noindent\rule{\textwidth}{0.4pt}
+\vspace{4pt}
+
+%==================== CASE 3 ====================%
+\section*{Ques. 3: Early Warning Without Prediction Models (18 Marks)}
+
+A public health authority wants to reduce avoidable hospital readmissions but does not yet
+have the capability to build advanced predictive models. Available data includes patient
+demographics, discharge summaries, follow-up timelines, and basic utilization indicators.
+
+Policy makers want insights that can be acted upon immediately.
+
+\begin{enumerate}[label=\textbf{3.\arabic*},leftmargin=1.2cm]
+  \item Explain how simple analytical indicators can be used as early-warning signals even
+  without predictive modeling.
+  \item Identify two factors that may appear strongly associated with readmissions but
+  should be interpreted cautiously. Explain why.
+  \item Propose two practical, data-driven interventions that could reduce readmissions and
+  explain how analytics would help monitor their effectiveness.
+\end{enumerate}
+
+\vfill
+\begin{center}
+\textbf{--- End of Question Paper ---}
+\end{center}
+
+\end{document}

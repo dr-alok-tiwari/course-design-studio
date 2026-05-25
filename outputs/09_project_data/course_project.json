@@ -1,0 +1,258 @@
+{
+  "course": {
+    "course_title": "Storytelling Using Data Visualization",
+    "program": "PGDM–BDA",
+    "academic_year": "2026--27",
+    "course_type": "Elective / Skill-oriented course",
+    "credits": "2",
+    "term": "I",
+    "sessions_count": "16",
+    "session_duration": "75 minutes",
+    "mode": "Offline",
+    "instructor": "Dr Alok Tiwari",
+    "email": "shodhkarta.alok@gmail.com",
+    "tools": "Power BI\nTableau Public\nExcel\nDatawrapper\nFlourish",
+    "description": "This course develops students' ability to convert data, charts, dashboards, and analytics outputs into clear managerial stories that support evidence-based decision-making.",
+    "relevance": "The course is relevant for analytics-facing managers who must communicate evidence, recommendations, and uncertainty to business stakeholders.",
+    "prerequisites": "Basic familiarity with spreadsheets and business data.",
+    "teaching_methods": "Interactive lectures, dashboard critiques, short labs, peer review, caselets, and storytelling workshops."
+  },
+  "plos": [
+    "CG1 - Quantitative Literacy",
+    "CG6 - Leadership Style",
+    "CG2 - Communication"
+  ],
+  "clos": [
+    {
+      "text": "Explain the role of data visualization in presenting analytics-driven solutions to management problems.",
+      "bloom": "L2 -- Understand",
+      "plos": "CG6 - Leadership Style"
+    },
+    {
+      "text": "Select and design appropriate charts, dashboards, and visual layouts for different business contexts and stakeholder needs.",
+      "bloom": "L4 -- Analyze",
+      "plos": "CG1 - Quantitative Literacy"
+    },
+    {
+      "text": "Construct coherent and decision-oriented narratives from data using visualization tools and storytelling frameworks.",
+      "bloom": "L6 -- Create",
+      "plos": "CG1 - Quantitative Literacy"
+    },
+    {
+      "text": "Communicate business insights and strategic recommendations effectively through visual stories.",
+      "bloom": "L5 -- Evaluate",
+      "plos": "CG6 - Leadership Style"
+    }
+  ],
+  "modules": [
+    {
+      "module": "Module 1: Foundations of Data Visualization",
+      "sessions": "Sessions 1--4",
+      "description": "Why visualization matters; data types and chart types; principles of visual design; misleading charts."
+    },
+    {
+      "module": "Module 2: Dashboard Design and Visual Communication",
+      "sessions": "Sessions 5--8",
+      "description": "Dashboard purpose, layout, hierarchy, color, labels, comparisons, and business KPIs."
+    },
+    {
+      "module": "Module 3: Storytelling with Data",
+      "sessions": "Sessions 9--12",
+      "description": "Narrative flow, audience adaptation, annotation, insight framing, and action orientation."
+    },
+    {
+      "module": "Module 4: Business and Strategy Applications",
+      "sessions": "Sessions 13--16",
+      "description": "Sales, marketing, operations, finance, healthcare, and strategic business storytelling contexts."
+    }
+  ],
+  "evaluations": [
+    {
+      "method": "Class Participation",
+      "weight": "10%",
+      "when": "Throughout",
+      "clos": "CLO1--CLO4"
+    },
+    {
+      "method": "Quiz",
+      "weight": "15%",
+      "when": "After Session 12",
+      "clos": "CLO1, CLO2"
+    },
+    {
+      "method": "Mid Term Examination",
+      "weight": "35%",
+      "when": "Mid-course",
+      "clos": "CLO1--CLO3"
+    },
+    {
+      "method": "End-Term Examination",
+      "weight": "40%",
+      "when": "End of course",
+      "clos": "CLO2--CLO4"
+    }
+  ],
+  "sessions": [
+    {
+      "no": 1,
+      "topic": "Introduction: Why Data Visualization and Storytelling Matter",
+      "faculty": "Dr Alok Tiwari",
+      "activity": "Opening case and discussion",
+      "clos": "CLO1",
+      "mode": "Offline"
+    },
+    {
+      "no": 2,
+      "topic": "Mapping Data to Visual Forms",
+      "faculty": "Dr Alok Tiwari",
+      "activity": "Chart-type selection exercise",
+      "clos": "CLO1, CLO2",
+      "mode": "Offline"
+    },
+    {
+      "no": 3,
+      "topic": "Coordinate Systems, Axes, and Scales",
+      "faculty": "Dr Alok Tiwari",
+      "activity": "Redesign misleading axes",
+      "clos": "CLO1, CLO2",
+      "mode": "Offline"
+    },
+    {
+      "no": 4,
+      "topic": "Color, Emphasis, and Visual Attention",
+      "faculty": "Dr Alok Tiwari",
+      "activity": "Before-after color refinement",
+      "clos": "CLO2",
+      "mode": "Offline"
+    },
+    {
+      "no": 5,
+      "topic": "Visualizing Amounts with a Message",
+      "faculty": "Dr Alok Tiwari",
+      "activity": "Business comparison visual",
+      "clos": "CLO2, CLO3",
+      "mode": "Offline"
+    },
+    {
+      "no": 6,
+      "topic": "Visualizing Distributions and Variation",
+      "faculty": "Dr Alok Tiwari",
+      "activity": "Distribution interpretation",
+      "clos": "CLO2, CLO3",
+      "mode": "Offline"
+    },
+    {
+      "no": 7,
+      "topic": "Visualizing Proportions and Composition",
+      "faculty": "Dr Alok Tiwari",
+      "activity": "Improve a composition chart",
+      "clos": "CLO2, CLO3",
+      "mode": "Offline"
+    },
+    {
+      "no": 8,
+      "topic": "Critiquing and Reframing Weak Visual Stories",
+      "faculty": "Dr Alok Tiwari",
+      "activity": "Dashboard critique",
+      "clos": "CLO1--CLO3",
+      "mode": "Offline"
+    },
+    {
+      "no": 9,
+      "topic": "Visualizing Relationships and Building Insight",
+      "faculty": "Dr Alok Tiwari",
+      "activity": "Pattern-to-insight note",
+      "clos": "CLO2, CLO3",
+      "mode": "Offline"
+    },
+    {
+      "no": 10,
+      "topic": "Visualizing Time Series and Change Over Time",
+      "faculty": "Dr Alok Tiwari",
+      "activity": "Time-series narrative",
+      "clos": "CLO3, CLO4",
+      "mode": "Offline"
+    },
+    {
+      "no": 11,
+      "topic": "Dashboard Storytelling for Business Audiences",
+      "faculty": "Dr Alok Tiwari",
+      "activity": "Executive dashboard wireframe",
+      "clos": "CLO2, CLO3, CLO4",
+      "mode": "Offline"
+    },
+    {
+      "no": 12,
+      "topic": "Annotation, Titles, Captions, and Narrative Flow",
+      "faculty": "Dr Alok Tiwari",
+      "activity": "Annotation clinic",
+      "clos": "CLO3, CLO4",
+      "mode": "Offline"
+    },
+    {
+      "no": 13,
+      "topic": "Common Pitfalls in Data Storytelling",
+      "faculty": "Dr Alok Tiwari",
+      "activity": "Identify and correct pitfalls",
+      "clos": "CLO1, CLO2",
+      "mode": "Offline"
+    },
+    {
+      "no": 14,
+      "topic": "Strategy Communication through Visual Stories",
+      "faculty": "Dr Alok Tiwari",
+      "activity": "Recommendation storyboard",
+      "clos": "CLO3, CLO4",
+      "mode": "Offline"
+    },
+    {
+      "no": 15,
+      "topic": "Integrated Storytelling with Data Workshop",
+      "faculty": "Dr Alok Tiwari",
+      "activity": "End-to-end case workshop",
+      "clos": "CLO1--CLO4",
+      "mode": "Offline"
+    },
+    {
+      "no": 16,
+      "topic": "Guest Session: Healthcare Data Visualization",
+      "faculty": "Dr Alok Tiwari",
+      "activity": "Healthcare dashboard insight note",
+      "clos": "CLO2--CLO4",
+      "mode": "Offline"
+    }
+  ],
+  "readings": "Cole Nussbaumer Knaflic, Storytelling with Data\nStephen Few, Information Dashboard Design\nEdward Tufte, The Visual Display of Quantitative Information",
+  "mapping_component": "Mid-Term Examination",
+  "mapping_marks": "54",
+  "mapping_duration": "2 Hours",
+  "rubric_assessment": "Course Assessment",
+  "quiz": {
+    "quiz_no": "Quiz--1",
+    "duration": "15 Minutes",
+    "marks": 15,
+    "total_questions": 15,
+    "marks_per_question": 1,
+    "topics": "chart selection\ndashboard interpretation\ndata storytelling",
+    "difficulty_mix": {
+      "Easy": 5,
+      "Moderate": 5,
+      "Difficult": 5
+    },
+    "include_answer_key": true
+  },
+  "exam": {
+    "exam_type": "Mid Term Examination",
+    "weightage": "30%",
+    "marks": 54,
+    "duration": "2 Hours",
+    "book_type": "Open Book",
+    "domain": "Business Analytics",
+    "marks_per_question": 18,
+    "topics": "dashboard interpretation\ndiagnostic analytics\nmanagerial decision-making",
+    "include_marking_scheme": true
+  },
+  "ppt_topic": "Dashboard Storytelling for Business Audiences",
+  "ppt_slide_count": 12,
+  "study_topic": "Data Storytelling"
+}

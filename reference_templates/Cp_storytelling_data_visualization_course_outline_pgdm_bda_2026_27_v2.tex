@@ -1,0 +1,386 @@
+%============================================================
+% Goa Institute of Management - Course Outline
+% Storytelling using Data Visualization | PGDM-BDA | AY 2026-27
+% Layout-safe version: fixed-width boxed tables, no overlap
+%============================================================
+\documentclass[10pt,a4paper]{article}
+
+% ---------- PAGE AND FONT ----------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=0.55in]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage{ragged2e}
+\usepackage{needspace}
+
+% ---------- TABLES AND BOXES ----------
+\usepackage{array,booktabs,longtable,tabularx,multirow,makecell,xltabular}
+\usepackage[table,dvipsnames]{xcolor}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{xurl}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[en-GB]{datetime2}
+
+% ---------- COLORS ----------
+\definecolor{GIMBlue}{RGB}{0,60,130}
+\definecolor{GIMGold}{RGB}{245,180,40}
+\definecolor{SoftGray}{RGB}{245,246,248}
+\definecolor{LightGray}{RGB}{235,240,247}
+\definecolor{VeryLightBlue}{RGB}{245,249,255}
+
+% ---------- HYPERLINKS ----------
+\hypersetup{
+  colorlinks=true,
+  linkcolor=GIMBlue,
+  urlcolor=GIMBlue,
+  citecolor=GIMBlue,
+  breaklinks=true
+}
+\urlstyle{same}
+
+% ---------- GLOBAL LAYOUT SAFEGUARDS ----------
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\LTpre}{4pt}
+\setlength{\LTpost}{8pt}
+\setlength{\arrayrulewidth}{0.45pt}
+\renewcommand{\arraystretch}{1.18}
+\emergencystretch=4em
+\sloppy
+\raggedbottom
+\hyphenpenalty=500
+\exhyphenpenalty=500
+\tolerance=2000
+
+% ---------- COLUMN TYPES ----------
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\Centering\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+
+% ---------- SECTION STYLE ----------
+\titleformat{\section}{\large\bfseries\color{GIMBlue}}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{GIMBlue}}{\thesubsection}{0.5em}{}
+\setlist[itemize]{leftmargin=1.2em,itemsep=2pt,topsep=2pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.4em,itemsep=3pt,topsep=2pt,parsep=0pt}
+
+% ---------- HEADER / FOOTER ----------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\footnotesize Course Outline -- Storytelling using Data Visualization as on \DTMtoday\ (PGDM-BDA, Term 1, 2 Credits) -- Dr Alok Tiwari \quad | \quad \thepage}
+
+% ---------- BOX STYLES ----------
+\tcbset{
+  prismbox/.style={
+    enhanced,
+    width=\textwidth,
+    boxsep=0pt,
+    left=8pt,right=8pt,top=6pt,bottom=6pt,
+    arc=1.5pt,
+    boxrule=0.75pt,
+    before skip=8pt,
+    after skip=10pt
+  },
+  headerbox/.style={
+    prismbox,
+    colback=white,
+    colframe=black,
+    top=7pt,
+    bottom=7pt,
+    before skip=0pt,
+    after skip=10pt
+  },
+  sectionbox/.style={
+    prismbox,
+    breakable,
+    colback=white,
+    colframe=GIMBlue
+  },
+  programbox/.style={
+    prismbox,
+    breakable,
+    colback=white,
+    colframe=GIMBlue,
+    colbacktitle=LightGray,
+    coltitle=black,
+    fonttitle=\bfseries
+  },
+  noteinner/.style={
+    prismbox,
+    breakable,
+    colback=VeryLightBlue,
+    colframe=GIMBlue,
+    left=6pt,right=6pt,top=5pt,bottom=5pt,
+    boxrule=0.6pt,
+    arc=1pt,
+    before skip=6pt,
+    after skip=8pt
+  }
+}
+
+\newenvironment{WholeArticleBox}{}{}
+
+% ---------- MACROS ----------
+\newcommand{\CLO}[1]{\textbf{CLO#1}}
+\newcommand{\CGOne}{\textbf{CG1: Quantitative Literacy} -- Students use data-driven and analytical approaches to recommend evidence-based solutions to business and managerial problems.}
+\newcommand{\CGSix}{\textbf{CG6: Leadership Style} -- Students evaluate different leadership styles and determine their effectiveness in diverse organizational and business contexts.}
+
+\newcommand{\GIMHeader}{%
+\begin{tcolorbox}[headerbox]
+\begin{minipage}{0.16\linewidth}
+\centering
+\IfFileExists{GIM_Blue_PNG_Logo.png}{\includegraphics[width=0.95\linewidth,keepaspectratio]{GIM_Blue_PNG_Logo.png}}{\fbox{\parbox[c][1.6cm][c]{2.0cm}{\centering\scriptsize GIM\\Logo}}}
+\end{minipage}\hfill
+\begin{minipage}{0.80\linewidth}
+\centering
+{\Large\bfseries GOA INSTITUTE OF MANAGEMENT\par}
+{\normalsize\bfseries Sanquelim Campus, Poriem, Sattari, Goa\par}
+{\small\bfseries COURSE OUTLINE -- PGDM-BDA\par}
+{\small Academic Year 2026--27\par}
+\end{minipage}
+\end{tcolorbox}}
+
+% ---------- DOCUMENT ----------
+\begin{document}
+\justifying
+\GIMHeader
+
+\begin{WholeArticleBox}
+
+%============================================================
+% ======= PROGRAM DETAILS =======
+\begin{tcolorbox}[programbox, title=\textbf{Program Details}, colbacktitle=white]
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{@{}l X l X@{}}
+\textbf{Programme} & PGDM-BDA & \textbf{Academic Year} & 2026--27 \\
+\textbf{Type} & Core & \textbf{Credits} & 2 \\
+\textbf{Term} & 1 & \textbf{Sessions} & 16 (75 minutes each) \\
+\textbf{Course Title} & Storytelling using Data Visualization & \textbf{Mode} & Offline / Blended \\
+\textbf{Instructor} & \href{https://dr-alok-tiwari.github.io/}{Dr.\ Alok Tiwari} & \textbf{Email} & \href{mailto:alok@gim.ac.in}{alok@gim.ac.in} \\
+\textbf{Hands-on Tools} & Tableau Public, Flourish, Datawrapper, RAWGraphs, Google Sheets / Excel, and Power BI & \textbf{Tool Mode} & Guided Labs + Cases + Storyboards \\
+\end{tabularx}
+\end{tcolorbox}
+
+%============================================================
+\section{About the Course}
+\begin{tcolorbox}[sectionbox]
+\textbf{a. Brief Description:}
+
+This course introduces students to the principles and practice of transforming data into clear, persuasive, and decision-oriented stories. It focuses on the selection of appropriate visual forms, the design of dashboards, and the communication of insights to managerial audiences. The course emphasizes not merely aesthetic chart creation, but the disciplined translation of analysis into business meaning, implication, and action.
+
+The course is application-oriented and suitable for Term 1 students in PGDM-BDA. It builds foundational capability in visual reasoning, dashboard critique, audience-centric communication, and strategic storytelling with data using no-cost and easily accessible tools.
+
+\textbf{b. Teaching Learning Method:}
+\begin{itemize}
+  \item Concept sessions on visual perception, chart selection, dashboard logic, and narrative flow.
+  \item Guided hands-on exercises using free-source / no-cost tools.
+  \item Critique of business dashboards and visualization examples.
+  \item Case-based discussions on managerial communication and decision support.
+  \item One guest session on Healthcare Data Visualization to expose students to domain-specific dashboard thinking.
+\end{itemize}
+\end{tcolorbox}
+
+%============================================================
+\section{Programme Learning Outcomes (PLO) and Course Learning Outcomes (CLO)}
+\begin{tcolorbox}[sectionbox]
+\textbf{Programme Learning Outcomes / Competency Goals mapped to this course as per Curriculum Map AY 2026--27 -- BDA Program, Term 1:}
+\begin{itemize}
+  \item \CGOne
+  \item \CGSix
+\end{itemize}
+\end{tcolorbox}
+
+\begin{tcolorbox}[sectionbox]
+\begingroup
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\textwidth}{|C{0.80cm}|Y|C{2.55cm}|Y|}
+\hline
+\rowcolor{LightGray}\textbf{S. No.} & \textbf{Course Learning Outcomes (CLOs)} & \textbf{Bloom's learning level} & \textbf{CGs mapped / Independent CLO} \\
+\hline
+%\item \CGSix
+1 & \CLO{1}: Explain the role of data visualization in presenting analytics-driven solutions to management problems. & L2 -- Understand & CG6 - Leadership Style\\
+\hline
+2 & \CLO{2}: Select and design appropriate charts, dashboards, and visual layouts for different business contexts and stakeholder needs. & L4 -- Analyze & CG1 - Quantitative Literacy\\
+\hline
+3 & \CLO{3}: Construct coherent and decision-oriented narratives from data using visualization tools and storytelling frameworks. & L6 -- Create &  CG1 - Quantitative Literacy \\
+\hline
+4 & \CLO{4}: Communicate business insights and strategic recommendations effectively through visual stories. & L5 -- Evaluate & CG6 - Leadership Style  \\
+\hline
+\end{tabularx}
+\endgroup
+\end{tcolorbox}
+
+%============================================================
+\section{Syllabus}
+\begin{tcolorbox}[sectionbox]
+\textbf{a. Synchronous topics and sub-topics to be covered in class}
+\begin{enumerate}
+  \item \textbf{Module 1: Foundations of Data Visualization (Sessions 1--4).} Why visualization matters; data types and chart types; principles of good visual design; common visualization errors and misleading charts; visual perception, attention, axes, scales, and responsible framing.
+  \item \textbf{Module 2: Dashboard Design and Visual Communication (Sessions 5--8).} Dashboard purpose, layout, hierarchy, use of color, labels, comparisons, business KPIs, critique of weak charts, and managerial dashboard thinking.
+  \item \textbf{Module 3: Storytelling with Data (Sessions 9--12).} Narrative flow, audience adaptation, annotation, insight framing, action orientation, relationship visualization, time-series storytelling, and communication of implications.
+  \item \textbf{Module 4: Business and Strategy Applications (Sessions 13--16).} Storytelling with data in sales, marketing, operations, finance, healthcare, and strategic business contexts; integrated workshop and guest session on healthcare data visualization.
+\end{enumerate}
+
+\textbf{b. Asynchronous topics and subtopics for self-study through provided learning resources and MOOCs}
+\begin{itemize}
+  \item Self-paced review of chart selection principles, visual perception, and common visualization errors.
+  \item Tool familiarization with Tableau Public, Datawrapper, Flourish, RAWGraphs, Google Sheets / Excel, and Power BI.
+  \item Practice using sample datasets to create bar charts, dot plots, heatmaps, distributions, scatter plots, and line charts.
+  \item Independent critique of business dashboards and public-facing data stories.
+  \item Preparation of short visual storyboards connecting context, evidence, insight, implication, and action.
+\end{itemize}
+\end{tcolorbox}
+
+%============================================================
+\section{Evaluation Components}
+\begin{tcolorbox}[sectionbox]
+\begingroup
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\textwidth}{|C{0.80cm}|Y|C{1.55cm}|Y|C{2.30cm}|}
+\hline
+\rowcolor{LightGray}\textbf{S. No.} & \textbf{Evaluation method} & \textbf{Weight} & \textbf{When} & \textbf{CLOs to be evaluated} \\
+\hline
+1 & Class participation & 10\% & Throughout the course & NA \\
+\hline
+2 & Quiz & 15\% & After Session 12 & CLO1, CLO2 \\
+\hline
+3 & Mid Term Examination & 35\% & Mid-course & CLO1--CLO3 \\
+\hline
+4 & End-Term Examination & 40\% & End of course & CLO2--CLO4 \\
+\hline
+\end{tabularx}
+\endgroup
+\end{tcolorbox}
+
+\textbf{Note:}
+
+Class participation will be evaluated based on classroom based questions asked on a regular basis
+
+%============================================================
+\section{Session Plan}
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\renewcommand{\arraystretch}{1.22}
+\begin{longtable}{|C{0.85cm}|L{4.20cm}|L{1.75cm}|L{6.15cm}|C{1.55cm}|C{1.15cm}|}
+\hline
+\rowcolor{LightGray}\textbf{Sess. No.} & \textbf{Topic} & \textbf{Faculty} & \textbf{Reading / activity} & \textbf{CLOs covered} & \textbf{Mode} \\
+\hline
+\endfirsthead
+\hline
+\rowcolor{LightGray}\textbf{Sess. No.} & \textbf{Topic} & \textbf{Faculty} & \textbf{Reading / activity} & \textbf{CLOs covered} & \textbf{Mode} \\
+\hline
+\endhead
+1 & Introduction: Why Data Visualization and Storytelling Matter & Dr. Alok Tiwari & Why visuals alone are not enough; role of narrative in managerial communication and decision-making. Suggested reading: Knaflic, introductory chapter. & CLO1 & Offline \\
+\hline
+2 & Mapping Data to Visual Forms & Dr. Alok Tiwari & Data types, aesthetics, and matching variables to visual encodings for clear stories. Activity: chart-type selection exercise. & CLO1, CLO2 & Offline \\
+\hline
+3 & Coordinate Systems, Axes, and Scales & Dr. Alok Tiwari & Scale choice, axes, and how framing affects interpretation and message credibility. Activity: redesign misleading axes. & CLO1, CLO2 & Offline \\
+\hline
+4 & Color, Emphasis, and Visual Attention & Dr. Alok Tiwari & Using color to distinguish, guide attention, and highlight the intended takeaway. Activity: before-after color refinement. & CLO2 & Offline \\
+\hline
+5 & Visualizing Amounts with a Message & Dr. Alok Tiwari & Bar charts, dot plots, and heatmaps with focus on what message the chart should convey. Lab: basic business comparison visual. & CLO2, CLO3 & Offline \\
+\hline
+6 & Visualizing Distributions and Variation & Dr. Alok Tiwari & Histograms, density plots, boxplots, and explaining spread, comparison, and risk clearly. Activity: distribution interpretation. & CLO2, CLO3 & Offline \\
+\hline
+7 & Visualizing Proportions and Composition & Dr. Alok Tiwari & Showing shares, contribution, and composition while avoiding clutter and confusion. Activity: improve a composition chart. & CLO2, CLO3 & Offline \\
+\hline
+8 & Critiquing and Reframing Weak Visual Stories & Dr. Alok Tiwari & Diagnose weak charts; rewrite titles, redesign visuals, and sharpen the narrative. Activity: dashboard critique. & CLO1--CLO3 & Offline \\
+\hline
+9 & Visualizing Relationships and Building Insight & Dr. Alok Tiwari & Scatter plots, associations, and how to move from observed pattern to managerial insight. Activity: pattern-to-insight note. & CLO2, CLO3 & Offline \\
+\hline
+10 & Visualizing Time Series and Change Over Time & Dr. Alok Tiwari & Line charts, trends, comparisons, and telling a meaningful story of change. Lab: time-series narrative. & CLO3, CLO4 & Offline \\
+\hline
+11 & Dashboard Storytelling for Business Audiences & Dr. Alok Tiwari & Structuring dashboards for executives; context, comparison, takeaway, and action. Activity: executive dashboard wireframe. & CLO2, CLO3, CLO4 & Offline \\
+\hline
+12 & Annotation, Titles, Captions, and Narrative Flow & Dr. Alok Tiwari & Writing strong titles, adding annotations, and guiding the audience from data to decision. Activity: annotation clinic. & CLO3, CLO4 & Offline \\
+\hline
+13 & Common Pitfalls in Data Storytelling & Dr. Alok Tiwari & Misleading charts, decorative overload, poor sequencing, and weak action orientation. Activity: identify and correct storytelling pitfalls. & CLO1, CLO2 & Offline \\
+\hline
+14 & Strategy Communication through Visual Stories & Dr. Alok Tiwari & Turning analysis into business implication, recommendation, and strategic narrative. Activity: recommendation storyboard. & CLO3, CLO4 & Offline \\
+\hline
+15 & Integrated Storytelling with Data Workshop & Dr. Alok Tiwari & End-to-end case: build a visual story with context, evidence, insight, and action recommendation. & CLO1--CLO4 & Offline \\
+\hline
+16 & Guest Session: Healthcare Data Visualization & Guest Faculty & Healthcare dashboards, patient and operational metrics, and domain-specific storytelling examples. Reflection: healthcare dashboard insight note. & CLO2--CLO4 & Online / Offline \\
+\hline
+\end{longtable}
+\endgroup
+
+%============================================================
+\section{Texts and Learning Resources}
+\begin{tcolorbox}[sectionbox]
+\textbf{Textbooks:}
+\begin{itemize}
+  \item \href{https://www.storytellingwithdata.com/}{Cole Nussbaumer Knaflic, \emph{Storytelling with Data: A Data Visualization Guide for Business Professionals}, Wiley. Companion website: storytellingwithdata.com.}
+  \item \href{https://clauswilke.com/dataviz/}{Claus O. Wilke, \emph{Fundamentals of Data Visualization}, O'Reilly Media. Free online version available.}
+\end{itemize}
+
+\textbf{Reference Books and Readings:}
+\begin{itemize}
+  \item Stephen Few, \emph{Show Me the Numbers: Designing Tables and Graphs to Enlighten}, Analytics Press.
+  \item Alberto Cairo, \emph{The Truthful Art: Data, Charts, and Maps for Communication}, New Riders.
+  \item Alberto Cairo, \emph{How Charts Lie}, W. W. Norton \& Company.
+\end{itemize}
+
+\textbf{Tool-Based Learning Resources:}
+\begin{itemize}
+  \item \href{https://www.tableau.com/products/public}{Tableau Public (free).}
+  \item \href{https://www.tableau.com/learn}{Tableau Learn.}
+  \item \href{https://www.datawrapper.de/academy}{Datawrapper Academy.}
+  \item \href{https://www.datawrapper.de/learn}{Datawrapper Learn.}
+  \item \href{https://flourish.studio/}{Flourish.}
+  \item \href{https://helpcenter.flourish.studio/hc/en-us}{Flourish Help Centre.}
+  \item \href{https://app.rawgraphs.io/}{RAWGraphs.}
+  \item \href{https://learn.microsoft.com/en-us/power-bi/fundamentals/}{Microsoft Learn for Power BI.}
+\end{itemize}
+
+\textbf{Practice Resources:}
+\begin{itemize}
+  \item \href{https://public.tableau.com/app/learn/sample-data}{Tableau Public Sample Data.}
+  \item \href{https://www.storytellingwithdata.com/}{Storytelling with Data practical guidance on turning charts into clear, compelling, action-oriented stories.}
+  \item \href{https://www.microsoft.com/en-nz/power-platform/products/power-bi/topics/data-storytelling}{Microsoft Power BI: What is Data Storytelling?}
+  \item \href{https://www.thoughtspot.com/data-trends/best-practices/data-storytelling}{ThoughtSpot: Data Storytelling Best Practices.}
+  \item \href{https://shorthand.com/the-craft/examples-of-powerful-data-storytelling/index.html}{Shorthand: Examples of Powerful Data Storytelling.}
+\end{itemize}
+
+\textbf{Recommended Software:}
+\begin{itemize}
+  \item Tableau Public.
+  \item Datawrapper.
+  \item Flourish.
+  \item RAWGraphs.
+  \item Google Sheets / Excel.
+  \item Power BI, available through the institute.
+\end{itemize}
+\end{tcolorbox}
+
+%============================================================
+\section{Participation and Classroom Conduct}
+\begin{tcolorbox}[sectionbox]
+Students are expected to attend regularly, participate actively in critique and design exercises, contribute meaningfully to storyboard and dashboard discussions, and maintain professionalism in all classroom submissions and discussions.
+\end{tcolorbox}
+
+%============================================================
+\section{Other Policies (Brief)}
+\begin{tcolorbox}[sectionbox]
+\textbf{Attendance.} As per institute norms.\\
+\textbf{Integrity.} All submissions must reflect original work and proper academic conduct.\\
+\textbf{Communication.} All formal communication will be through institutional email / LMS.
+\end{tcolorbox}
+
+\end{WholeArticleBox}
+
+\end{document}

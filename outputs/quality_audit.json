@@ -1,0 +1,36 @@
+{
+  "overall": "Excellent",
+  "score": 100.0,
+  "checks": [
+    {
+      "check": "Course basics completed",
+      "status": "Excellent",
+      "suggestion": "Complete course title, programme, term, credits, and instructor."
+    },
+    {
+      "check": "CLO count suitable",
+      "status": "Excellent",
+      "suggestion": "Use 3 to 6 measurable CLOs for most PGDM courses."
+    },
+    {
+      "check": "CLO-PLO mapping present",
+      "status": "Excellent",
+      "suggestion": "Map every CLO to at least one PLO/CG."
+    },
+    {
+      "check": "Evaluation balance present",
+      "status": "Excellent",
+      "suggestion": "Include participation, quiz/assignment, mid-term/project, and end-term where applicable."
+    },
+    {
+      "check": "Session plan present",
+      "status": "Excellent",
+      "suggestion": "Add session-wise topics, activities, CLOs, and mode."
+    },
+    {
+      "check": "Higher-order learning included",
+      "status": "Excellent",
+      "suggestion": "For PGDM/MBA, include enough Analyze/Evaluate/Create outcomes."
+    }
+  ]
+}

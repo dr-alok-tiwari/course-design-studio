@@ -1,0 +1,38 @@
+{
+  "PGDM–BDA": {
+    "tone": "analytics-oriented",
+    "examples": [
+      "dashboards",
+      "forecasting",
+      "data storytelling",
+      "machine learning interpretation"
+    ]
+  },
+  "PGDM–HCM": {
+    "tone": "healthcare-managerial",
+    "examples": [
+      "patient waiting time",
+      "readmissions",
+      "claim denial",
+      "hospital operations"
+    ]
+  },
+  "PGDM Core": {
+    "tone": "managerial",
+    "examples": [
+      "marketing",
+      "finance",
+      "operations",
+      "HR decision-making"
+    ]
+  },
+  "Executive Education / MDP": {
+    "tone": "strategic and low-jargon",
+    "examples": [
+      "transformation",
+      "governance",
+      "resource allocation",
+      "performance review"
+    ]
+  }
+}

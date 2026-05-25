@@ -1,0 +1,32 @@
+{
+  "PGDM–BDA": [
+    "CG1 - Quantitative Literacy",
+    "CG2 - Communication",
+    "CG3 - Critical Thinking",
+    "CG6 - Leadership Style"
+  ],
+  "PGDM–HCM": [
+    "A.2 - Data-Driven Solutions",
+    "B.1 - Stakeholder Orientation",
+    "B.3 - Ethical Evaluation",
+    "C.2 - Technology Awareness"
+  ],
+  "PGDM Core": [
+    "Analytical Thinking",
+    "Managerial Communication",
+    "Ethical Decision-Making",
+    "Leadership and Teamwork"
+  ],
+  "FPM": [
+    "Research Design",
+    "Theory Development",
+    "Methodological Rigor",
+    "Scholarly Communication"
+  ],
+  "Executive Education / MDP": [
+    "Strategic Insight",
+    "Action Orientation",
+    "Organizational Impact",
+    "Responsible Leadership"
+  ]
+}
